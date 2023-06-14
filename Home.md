@@ -21,4 +21,6 @@ A module responsible for generating the final README file based on the merged in
 It takes the merged data as input and uses it to construct the desired README file structure.
 The Assembler utilizes the merged information to create the sections and content for the README file.
 
+![image](https://github.com/writeme-project/writeme/assets/91274142/b26494a1-e261-4012-984b-b6378d818144)
+
 This architecture and logic flow allows for a modular design where each component performs a specific task, and the data is passed from one stage to another in a structured manner. The ConverterOutput struct serves as an intermediate representation for each source of information, which is then merged using the Merger module. Finally, the Assembler module takes the merged information to generate the README file.
