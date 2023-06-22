@@ -1,0 +1,1 @@
+![image](https://github.com/writeme-project/writeme/assets/91274142/a7cb528b-df77-4072-9481-b7a3e7a520b1)
